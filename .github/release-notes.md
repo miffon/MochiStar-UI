@@ -1,5 +1,3 @@
-<!-- 每次 release 前直接修改這個檔案, workflow 會自動加上版本標題 -->
-
 更新:
 - `MochiStar-Windows-portable.zip`: 關閉 MochiStar, 解壓縮後用新的 `MochiStar` 資料夾取代舊版
 - `MochiStar-macOS-installer.dmg`: 關閉 MochiStar, 開啟 DMG 後將 `MochiStar.app` 拖入「應用程式」並取代舊版, 安裝完成後請在 Finder 中退出 MochiStar 卷宗
